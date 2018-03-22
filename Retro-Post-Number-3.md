@@ -1,5 +1,5 @@
 ### Keep
-- Working on getting the SQLite database running.
+- Setting up Sqlite for other pages
 - Splitting up work amongst ourselves.
 
 ### Stop
@@ -7,3 +7,4 @@
 
 ### Change
 - How we begin handling the Nutrition database.
+- Figuring out how our home page should look
